@@ -153,3 +153,4 @@ tk.Button(root, text="Get Recipes", font=("Arial", 15, "bold"), bg="#ff7f50", fg
 tk.Button(root, text="View Favorites", font=("Arial", 15, "bold"), bg="#ff61b8", fg="black", relief="raised", bd=3, command=view_favorites).pack(pady=10, ipadx=15, ipady=5)
 
 root.mainloop()
+
